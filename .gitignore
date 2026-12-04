@@ -1,0 +1,11 @@
+node_modules/
+.venv/
+venv/
+.vercel/
+__pycache__/
+*.pyc
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+.DS_Store
+Thumbs.db
